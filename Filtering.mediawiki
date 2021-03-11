@@ -1,0 +1,4 @@
+Help for chapter filtering
+
+The filtering system is not yet implemented.
+

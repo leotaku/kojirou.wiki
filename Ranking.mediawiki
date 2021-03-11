@@ -1,0 +1,32 @@
+Help for chapter ranking
+
+As you might already know manga on MangaDex are scanned,
+translated and typeset by independent hobbyist groups
+generally referred to as "scantlators".  Because of the
+lack of any monetary incentive, it is rare for a project
+to be scantlated from beginning to end by a single group.
+
+To make the best out of this situation, Kojirou provides a
+rudimentary ranking system in order to select the highest
+quality scantlations.
+
+By running the following command, you can try out different
+ranking algorithms without downloading chapters or images.
+If you are happy with the resulting list of chapters, just
+remove the "--dry-run" switch to download the manga.
+
+  $ kojirou --language LANG --rank ALGORITHM --dry-run
+
+Here is a short explanation for each of the available rankings.
+
+  newest-total (default):
+Prefer chapters by groups with the newest upload.
+  newest:
+Prefer chapters that have been uploaded most recently.
+  views-total:
+Prefer chapters by groups with the most total views.
+  views:
+Prefer chapters with the most views.
+  most:
+Prefer chapters by groups with the most uploaded chapters.
+
