@@ -8,7 +8,12 @@ Options:
   -k, --kindle-folder-mode  Generate folder structure for Kindle devices
   -d, --dry-run             Disable writing of any files
   -o, --out                 Output directory
-      --cpuprofile          Write CPU profile to this file
+  -f, --force               Overwrite existing volumes
+
+Filters:
+  -V, --volumes             Volume identifiers for chapter downloads
+  -C, --chapters            Chapter identifiers for chapter downloads
+  -G, --groups              Scantlation groups for chapter downloads
 
 Flags:
   -R, --help-ranking        Help for chapter ranking
