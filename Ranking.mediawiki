@@ -19,7 +19,9 @@ remove the "--dry-run" switch to download the manga.
 
 Here is a short explanation for each of the available rankings.
 
-  newest-total (default):
+  most (default):
+Prefer chapters by groups with the most uploaded chapters.
+  newest-total:
 Prefer chapters by groups with the newest upload.
   newest:
 Prefer chapters that have been uploaded most recently.
@@ -27,6 +29,4 @@ Prefer chapters that have been uploaded most recently.
 Prefer chapters by groups with the most total views.
   views:
 Prefer chapters with the most views.
-  most:
-Prefer chapters by groups with the most uploaded chapters.
 
