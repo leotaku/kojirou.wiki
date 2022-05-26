@@ -5,6 +5,7 @@ Usage:
 Options:
   -l, --language            Language for chapter downloads
   -r, --rank                Chapter ranking method to use
+  -a, --autocrop            Crop whitespace from pages automatically
   -k, --kindle-folder-mode  Generate folder structure for Kindle devices
   -d, --dry-run             Disable writing of any files
   -o, --out                 Output directory
