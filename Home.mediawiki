@@ -11,6 +11,7 @@ Options:
   -d, --dry-run             Disable writing of any files
   -o, --out                 Output directory
   -f, --force               Overwrite existing volumes
+  -D, --disk                Load additional content from disk
 
 Filters:
   -V, --volumes             Volume identifiers for chapter downloads
