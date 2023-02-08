@@ -8,6 +8,7 @@ Options:
   -a, --autocrop            Crop whitespace from pages automatically
   -k, --kindle-folder-mode  Generate folder structure for Kindle devices
   -p, --left-to-right       Make reading direction left to right
+  -n, --fill-volume-number  Fill volume number with leading zeros in title
   -d, --dry-run             Disable writing of any files
   -o, --out                 Output directory
   -f, --force               Overwrite existing volumes
