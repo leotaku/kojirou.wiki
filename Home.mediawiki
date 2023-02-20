@@ -1,4 +1,4 @@
-Generate Kindle-compatible EBooks from MangaDex
+Generate Kindle-compatible e-books from MangaDex
 Usage:
   kojirou [flags..] <identifier>
 
